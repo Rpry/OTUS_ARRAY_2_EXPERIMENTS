@@ -21,11 +21,12 @@ public static class HashSetExperiments
 
         Console.WriteLine(hash2.Contains(1));
         
+        
+        //var hash3 = new HashSet<Person>();
         var hash3 = new HashSet<Person>(Person.NameComparer);
         hash3.Add(new Person() { Name = "Ivan" });
         hash3.Add(new Person() { Name = "Petr" });
         hash3.Add(new Person() { Name = "Ivan" });
-        
         Console.WriteLine(hash3.Contains(new Person() { Name = "Petr" }));
     }
 }

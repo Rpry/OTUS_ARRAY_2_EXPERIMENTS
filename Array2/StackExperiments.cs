@@ -9,7 +9,7 @@ public static class StackExperiments
         var current = stack.Peek();
         stack.Push("two");
         var last = stack.Pop();
-        last = stack.Pop();
+        //stack.Clear();
 
         //stack[1]
         /*

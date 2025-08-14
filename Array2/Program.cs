@@ -1,7 +1,7 @@
 ﻿using Array2;
 
 // call stack
-//CallStack.Method1();
+CallStack.Method1();
 
 // Stack
 //StackExperiments.Do();
@@ -17,7 +17,6 @@
 //await (new ComplexityTests()).Queue_AddElement();
 //await (new ComplexityTests()).Queue_CleanAll();
 
-
 //getHashCode
 //GetHashCodeExperiments.Do();
 
@@ -28,7 +27,7 @@
 
 //dict
 //DictionaryExperiments.Do();
-await (new ComplexityTests()).Dictionary_AddElement();
+//await (new ComplexityTests()).Dictionary_AddElement();
 
 Console.WriteLine("exit");
 

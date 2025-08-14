@@ -8,7 +8,9 @@ public static class QueueExperiments
         queue.Enqueue("one");
         var current = queue.Peek();
         queue.Enqueue("two");
+        queue.Enqueue("three");
         var last = queue.Dequeue();
+        last = queue.Dequeue();
         last = queue.Dequeue();
     }
 }
